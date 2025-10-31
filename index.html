@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Regnum — Consultas Bancárias & Limpeza de Nome</title>
+  <meta name="description" content="Serviços profissionais de consulta bancária, análise de crédito e limpeza de nome com atendimento sigiloso e especializado." />
+  <style>
+    :root{
+      --bg:#0d0d0d;
+      --text:#ffffff;
+      --muted:#bfbfbf;
+      --gold1:#d4af37; /* metálico claro */
+      --gold2:#b88a15; /* metálico escuro */
+      --maxw:1100px;
+      font-family: 'Poppins', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      background:var(--bg);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      padding:0;
+    }
+
+    header{
+      width:100%;
+      padding:24px 32px;
+      display:flex;
+      justify-content:center;
+    }
+
+    .container{
+      width:100%;
+      max-width:var(--maxw);
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+    }
+
+    .logo-row{
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+
+    .brand{font-size:24px;font-weight:700;letter-spacing:0.8px;background:linear-gradient(90deg,var(--gold1),var(--gold2));-webkit-background-clip:text;color:transparent;}
+    .tag{font-size:13px;color:var(--muted);margin-top:-4px}
+
+    main{
+      display:flex;
+      flex-direction:row;
+      justify-content:center;
+      align-items:center;
+      gap:60px;
+      padding:60px 32px;
+      flex-wrap:wrap;
+    }
+
+    .hero{
+      flex:1 1 420px;
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+      min-width:320px;
+    }
+
+    h1{
+      font-size:38px;
+      line-height:1.05;
+      background:linear-gradient(90deg,var(--gold1),var(--gold2));
+      -webkit-background-clip:text;
+      color:transparent;
+    }
+
+    .lead{font-size:16px;color:var(--muted);max-width:480px;line-height:1.4}
+
+    .form-box{
+      flex:1 1 380px;
+      background:#111111;
+      padding:32px 30px;
+      border-radius:14px;
+      border:1px solid rgba(212,175,55,0.25);
+      box-shadow:0 0 20px rgba(212,175,55,0.15);
+      min-width:320px;
+    }
+
+    form{display:flex;flex-direction:column;gap:14px}
+    label{font-size:14px;color:var(--muted)}
+    input,textarea{
+      background:#0d0d0d;
+      border:1px solid rgba(212,175,55,0.3);
+      padding:14px 16px;
+      border-radius:10px;
+      color:var(--text);
+      font-size:14px;
+    }
+    input:focus,textarea:focus{
+      border-color:var(--gold1);
+      outline:none;
+      box-shadow:0 0 14px rgba(212,175,55,0.5);
+    }
+
+    .whats-btn{
+      margin-top:6px;
+      background:linear-gradient(90deg,var(--gold1),var(--gold2));
+      border:0;
+      padding:14px;
+      border-radius:10px;
+      color:#000;
+      font-weight:700;
+      font-size:15px;
+      cursor:pointer;
+      transition:transform .15s ease, box-shadow .15s ease;
+    }
+    .whats-btn:hover{box-shadow:0 0 18px rgba(212,175,55,0.45);transform:translateY(-2px)}
+
+    footer{text-align:center;color:var(--muted);font-size:13px;padding:40px 0}
+
+    /* RESPONSIVE */
+    @media(max-width:800px){
+      h1{font-size:30px;}
+      main{gap:30px;padding:40px 20px;}
+      .form-box{padding:24px;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo-row">
+      <!-- Ícone Leão com Coroa (SVG minimalista) -->
+      <svg width="48" height="48" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#d4af37"/><stop offset="1" stop-color="#b88a15"/></linearGradient></defs>
+        <circle cx="32" cy="32" r="30" stroke="url(#g)" stroke-width="2"/>
+        <path d="M20 39c2-6 8-10 12-10s10 4 12 10" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M24 26c2 0 3-5 8-5s6 5 8 5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M32 13l3 6 5-2 1 3-6 3-3-6-3 6-6-3 1-3 5 2 3-6z" fill="url(#g)"/>
+      </svg>
+      <div>
+        <div class="brand">Regnum</div>
+        <div class="tag">Consultas Bancárias • Limpeza de Nome</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Recupere seu crédito com segurança e profissionalismo</h1>
+    <p class="lead">Análise de score, consultas bancárias, negociação de pendências e orientação especializada para limpar seu nome com sigilo e agilidade.</p>
+  </section>
+
+  <section class="form-box">
+    <form id="contato" onsubmit="return sendWA(event)">
+      <label>Nome completo</label>
+      <input id="name" required placeholder="Seu nome"/>
+
+      <label>WhatsApp</label>
+      <input id="phone" required placeholder="(DDD) 9 9999-9999"/>
+
+      <label>Descreva sua situação (opcional)</label>
+      <textarea id="msg" rows="4" placeholder="Ex: Dívida no banco X, valor aproximado..."></textarea>
+
+      <button class="whats-btn" type="submit">Enviar para WhatsApp</button>
+    </form>
+  </section>
+</main>
+
+<footer>© Regnum — Todos os direitos reservados</footer>
+
+<script>
+  const COMPANY_WA = "PHONE_NUMBER"; // Ex: 5511999998888
+
+  function sendWA(e){
+    e.preventDefault();
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const msg = document.getElementById("msg").value.trim();
+
+    const text = `Olá, me chamo ${name}. Meu WhatsApp é ${phone}.
+${msg ? `Relato: ${msg}` : ''}
+
+Solicito orientação sobre limpeza de nome/consulta bancária.`;
+    const url = COMPANY_WA && COMPANY_WA !== "PHONE_NUMBER" ? `https://wa.me/${67982083077}?text=${encodeURIComponent(text)}` : `https://wa.me/?text=${encodeURIComponent(text)}`;
+    window.open(url, "_blank");
+  }
+</script>
+</body>
+</html>
